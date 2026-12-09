@@ -1,0 +1,9 @@
+{
+  "project": "geyser",
+  "version": "2.12.2-hako-lan",
+  "file": "Geyser-Spigot.jar",
+  "url": "https://github.com/oosawak/hako-geyser/releases/download/v2.12.2-hako-lan/Geyser-Spigot.jar",
+  "sha256": "145f95d9f87f930662beeec840476c23b2eab1c957327d9836ba716da96fb72e",
+  "bytes": 53592758,
+  "license": "MIT"
+}
